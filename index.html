@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pulso Comercial | Gestión, Adopción y Retención de Clientes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVEGACIÓN PRINCIPAL (Punto de entrada claro y descubribilidad) -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="brand">
+        <span class="brand-pulse"></span>
+        Pulso <strong>Comercial</strong>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#segmentos">Segmentos</a>
+        <a href="#hci-matriz">Principios HCI</a>
+        <a href="#estilo">Sistema Visual</a>
+      </nav>
+      <a href="#demo" class="btn btn-primary">Probar Demo</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">Adopción y Retención Comercial</span>
+        <h1>Convierte la gestión informal en relaciones duraderas con tus clientes.</h1>
+        <p class="hero-subtitle">
+          <strong>Pulso Comercial</strong> digitaliza el seguimiento de ventas para PyMEs, trabajadores operativos y vendedores informales sin fricción técnica, diseñado bajo estándares rigurosos de Interacción Humano-Computadora (HCI).
+        </p>
+        <div class="hero-actions">
+          <a href="#segmentos" class="btn btn-primary btn-lg">Explorar Soluciones por Perfil</a>
+          <a href="#hci-matriz" class="btn btn-outline btn-lg">Ver Arquitectura HCI</a>
+        </div>
+        <div class="trust-indicators">
+          <span>✓ Sin curva de aprendizaje</span>
+          <span>✓ Adaptable a exteriores</span>
+          <span>✓ Control total del registro</span>
+        </div>
+      </div>
+
+      <!-- Vista previa interactiva / Mockup conceptual -->
+      <div class="hero-card">
+        <div class="mockup-header">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="mockup-title">Pulso Comercial — Vista Rápida</span>
+        </div>
+        <div class="mockup-body">
+          <div class="status-pill success">
+            <span class="status-indicator"></span>
+            Documento verificado y actualizado (Hoy, 08:30)
+          </div>
+          <div class="mockup-row">
+            <div>
+              <strong>Cliente: Ferretería El Sol</strong>
+              <p>Último contacto hace 2 días · Seguimiento activo</p>
+            </div>
+            <span class="priority-tag high">Alta Prioridad</span>
+          </div>
+          <div class="mockup-row">
+            <div>
+              <strong>Cotización #048 — Modificada</strong>
+              <p>Lista para revisión en pantalla de alto contraste</p>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" id="demoSaveBtn">Guardar Cambios</button>
+          </div>
+          <p id="saveFeedback" class="feedback-msg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE LOS 3 SEGMENTOS OBJETIVO + APLICACIÓN HCI -->
+  <section id="segmentos" class="segments-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Diseño Centrado en el Usuario</span>
+        <h2>Tres perfiles, tres experiencias diseñadas a medida</h2>
+        <p>Cada pantalla responde a las condiciones reales de uso de quienes compran, operan y venden día a día.</p>
+      </div>
+
+      <!-- Pestañas de navegación (Clasificación múltiple y Puntos de entrada) -->
+      <div class="tabs-bar" role="tablist" aria-label="Segmentos objetivo">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-target="panel-cliente">
+          1. El Cliente
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-target="panel-pyme">
+          2. Trabajador PyME
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-target="panel-informal">
+          3. Vendedor Informal
+        </button>
+      </div>
+
+      <!-- PANEL 1: CLIENTE -->
+      <article id="panel-cliente" class="segment-panel active" role="tabpanel">
+        <div class="panel-header">
+          <div>
+            <h3>Segmento: Cliente Final</h3>
+            <p>Interfaz limpia y minimalista enfocada en transparencia, lectura en movimiento y confianza documental.</p>
+          </div>
+          <div class="panel-actions-top">
+            <button type="button" class="btn btn-outline btn-sm" id="contrastToggleBtn">☀️ Modo Calle / Alto Contraste</button>
+            <span class="segment-tag">Enfoque: Claridad y Adaptabilidad</span>
+          </div>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <h4>Pantallas Limpias y Minimalistas</h4>
+            <p>Contenido específico sin saturación visual. Muestra únicamente el estado del pedido, comprobantes y fechas clave.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Verificación de Documentos</h4>
+            <p>Indicadores claros de documentos actualizados y modificados con marcas de tiempo visibles para evitar malentendidos.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Adaptable a Calle y Baja Luz</h4>
+            <p>Modo de alto contraste automático y tipografía legible para consultar información bajo luz solar directa o entornos oscuros.</p>
+          </div>
+        </div>
+
+        <!-- Desglose HCI para Cliente -->
+        <div class="hci-breakdown">
+          <h4>Aplicación de Principios HCI — Perfil Cliente</h4>
+          <div class="hci-grid">
+            <div class="hci-item">
+              <strong>Arquitectura de Información</strong>
+              <ul>
+                <li><em>Revelación progresiva:</em> Muestra primero el resumen del documento y despliega detalles técnicos solo al solicitarlos.</li>
+                <li><em>Puntos de entrada:</em> Acceso directo mediante enlace único sin registros complejos.</li>
+                <li><em>Clasificación múltiple:</em> Ordena documentos por fecha, estado de modificación o tipo de servicio.</li>
+              </ul>
+            </div>
+            <div class="hci-item">
+              <strong>Usabilidad</strong>
+              <ul>
+                <li><em>Visibilidad de estado:</em> Etiquetas explícitas de "Actualizado" o "Modificado recientemente".</li>
+                <li><em>Prevención de errores:</em> Alertas visuales claras si un documento requiere aprobación.</li>
+                <li><em>Reconocer antes que recordar:</em> Iconografía universal y vista previa directa de comprobantes.</li>
+              </ul>
+            </div>
+            <div class="hci-item">
+              <strong>Diseño Inclusivo</strong>
+              <ul>
+                <li><em>Situación del usuario:</em> Botón rápido de alto contraste para uso en la calle o baja iluminación.</li>
+                <li><em>Control y opciones:</em> Permite elegir entre vista compacta, lectura ampliada o descarga directa.</li>
+              </ul>
+            </div>
+            <div class="hci-item">
+              <strong>Diseño de Interacción</strong>
+              <ul>
+                <li><em>Autonomía:</em> El cliente verifica sus documentos sin depender de llamadas de confirmación.</li>
+                <li><em>Descubribilidad:</em> Acciones principales visibles a primera vista.</li>
+                <li><em>Simplicidad:</em> Flujo de lectura en un solo desplazamiento vertical.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PANEL 2: TRABAJADOR PYME -->
+      <article id="panel-pyme" class="segment-panel" role="tabpanel" hidden>
+        <div class="panel-header">
+          <div>
+            <h3>Segmento: Trabajador de PyME</h3>
+            <p>Herramientas ágiles para filtrar cartera, cargar datos rápidamente y priorizar tareas diarias sin cuellos de botella.</p>
+          </div>
+          <span class="segment-tag">Enfoque: Eficiencia y Priorización</span>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <h4>Filtrado y Criterios Específicos</h4>
+            <p>Segmentación inmediata por estado de pago, frecuencia de compra, zona o nivel de riesgo de abandono.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Flujo Optimizado de Carga de Datos</h4>
+            <p>Formularios cortos con autocompletado inteligente y carga por lotes para reducir el tiempo administrativo.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Tareas y Recordatorios por Prioridad</h4>
+            <p>Bandeja dinámica que reordena automáticamente llamadas, cobros y seguimientos según urgencia e impacto.</p>
+          </div>
+        </div>
+
+        <!-- Desglose HCI para Trabajador PyME -->
+        <div class="hci-breakdown">
+          <h4>Aplicación de Principios HCI — Perfil Trabajador PyME</h4>
+          <div class="hci-grid">
+            <div class="hci-item">
+              <strong>Arquitectura de Información</strong>
+              <ul>
+                <li><em>Revelación progresiva:</em> Filtros avanzados colapsables que mantienen limpia la tabla principal.</li>
+                <li><em>Puntos de entrada:</em> Acceso directo a "Tareas urgentes" o "Carga rápida" desde el panel inicial.</li>
+                <li><em>Clasificación múltiple:</em> Búsqueda combinada por criterios comerciales, fecha y prioridad.</li>
+              </ul>
+            </div>
+            <div class="hci-item">
+              <strong>Usabilidad</strong>
+              <ul>
+                <li><em>Visibilidad de estado:</em> Barras de progreso durante la carga de datos y contadores de tareas pendientes.</li>
+                <li><em>Prevención de errores:</em> Validación en tiempo real de campos numéricos y duplicados antes de guardar.</li>
+                <li><em>Reconocer antes que recordar:</em> Selectores predefinidos y etiquetas de prioridad por color y texto.</li>
+              </ul>
+            </div>
+            <div class="hci-item">
+              <strong>Diseño Inclusivo</strong>
+              <ul>
+                <li><em>Situación del usuario:</em> Operable tanto con teclado en oficina como con una mano en tablet o móvil.</li>
+                <li><em>Control y opciones:</em> El trabajador puede reordenar prioridades manualmente y personalizar sus filtros guardados.</li>
+              </ul>
+            </div>
+            <div class="hci-item">
+              <strong>Diseño de Interacción</strong>
+              <ul>
+                <li><em>Autonomía:</em> Gestión independiente de su cartera sin esperar aprobaciones intermedias.</li>
+                <li><em>Descubribilidad:</em> Controles de filtrado y creación siempre visibles en la barra superior.</li>
+                <li><em>Simplicidad:</em> Registro de operaciones frecuentes en menos de 3 pasos.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PANEL 3: VENDEDOR INFORMAL -->
+      <article id="panel-informal" class="segment-panel" role="tabpanel" hidden>
+        <div class="panel-header">
+          <div>
+            <h3>Segmento: Vendedor Informal</h3>
+            <p>Seguridad total al guardar cada venta, acceso instantáneo a contactos e historial para no perder ni un solo registro.</p>
+          </div>
+          <span class="segment-tag">Enfoque: Control y Cero Pérdida de Datos</span>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <h4>Confirmación Explícita al Guardar</h4>
+            <p>Retroalimentación visual inmediata y clara cada vez que se presiona el botón de guardar, eliminando la duda de si el dato quedó registrado.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Fácil Ubicación de Contacto e Historial</h4>
+            <p>Directorio accesible con búsqueda por nombre, apodo o producto, conectado directamente al historial completo de tratos y abonos.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Control y Decisiones en Todas las Opciones</h4>
+            <p>Sin automatismos ocultos: el vendedor decide cuándo editar, anular, reenviar o cerrar una operación con opciones explícitas.</p>
+          </div>
+        </div>
+
+        <!-- Desglose HCI para Vendedor Informal -->
+        <div class="hci-breakdown">
+          <h4>Aplicación de Principios HCI — Perfil Vendedor Informal</h4>
+          <div class="hci-grid">
+            <div class="hci-item">
+              <strong>Arquitectura de Información</strong>
+              <ul>
+                <li><em>Revelación progresiva:</em> Ficha esencial del cliente primero; historial detallado a un toque de distancia.</li>
+                <li><em>Puntos de entrada:</em> Buscador grande de contactos y botón de nueva venta siempre disponibles.</li>
+                <li><em>Clasificación múltiple:</em> Encuentra clientes por recientes, saldos pendientes o orden alfabético.</li>
+              </ul>
+            </div>
+            <div class="hci-item">
+              <strong>Usabilidad</strong>
+              <ul>
+                <li><em>Visibilidad de estado:</em> Mensaje de confirmación destacado al pulsar "Guardar" con hora exacta del respaldo.</li>
+                <li><em>Prevención de errores:</em> Avisos claros antes de salir sin guardar o modificar un historial previo.</li>
+                <li><em>Reconocer antes que recordar:</em> Historial cronológico visual de compras y pagos por cada contacto.</li>
+              </ul>
+            </div>
+            <div class="hci-item">
+              <strong>Diseño Inclusivo</strong>
+              <ul>
+                <li><em>Situación del usuario:</em> Botones amplios y lenguaje cotidiano pensado para ventas rápidas en campo o mostrador.</li>
+                <li><em>Control y opciones:</em> El usuario siempre manda: puede deshacer cambios, editar montos o elegir cómo compartir recibos.</li>
+              </ul>
+            </div>
+            <div class="hci-item">
+              <strong>Diseño de Interacción</strong>
+              <ul>
+                <li><em>Autonomía:</em> Administra su negocio completo desde el teléfono sin depender de cuadernos ni terceros.</li>
+                <li><em>Descubribilidad:</em> Etiquetas textuales claras acompañando cada ícono (Guardar, Buscar, Historial).</li>
+                <li><em>Simplicidad:</em> Pantallas directas sin menús anidados ni jerga contable compleja.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- MATRIZ RESUMEN DE PILARES HCI -->
+  <section id="hci-matriz" class="hci-matrix-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Fundamento Metodológico</span>
+        <h2>Los 4 Pilares HCI de Pulso Comercial</h2>
+        <p>Cada decisión de interfaz está respaldada por principios de ingeniería de usabilidad.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-number">01</div>
+          <h3>Arquitectura de Información</h3>
+          <p><strong>Revelación progresiva</strong> para evitar sobrecarga cognitiva, <strong>puntos de entrada</strong> directos según el rol y <strong>clasificación múltiple</strong> para hallar datos por cualquier criterio.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-number">02</div>
+          <h3>Usabilidad</h3>
+          <p><strong>Visibilidad del estado</strong> del sistema en todo momento, prevención y gestión clara de <strong>errores</strong>, y diseño basado en <strong>reconocer antes que recordar</strong>.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-number">03</div>
+          <h3>Diseño Inclusivo</h3>
+          <p>Adaptación real a la <strong>situación del usuario</strong> (calle, baja luz, movilidad) y filosofía de <strong>dejar al usuario mandar</strong> ofreciendo siempre opciones reversibles.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-number">04</div>
+          <h3>Diseño de Interacción</h3>
+          <p>Fomento de la <strong>autonomía</strong> operativa, alta <strong>descubribilidad</strong> de funciones clave y <strong>simplicidad</strong> estructural en cada flujo de trabajo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN GUÍA DE ESTILO 60-30-10 -->
+  <section id="estilo" class="style-rule-section">
+    <div class="container">
+      <div class="style-box">
+        <div class="style-info">
+          <span class="section-kicker">Identidad Visual</span>
+          <h2>Regla Cromática 60 · 30 · 10</h2>
+          <p>Un sistema visual diseñado para maximizar la legibilidad en exteriores, proyectar confianza institucional y dirigir la atención exclusivamente hacia las acciones críticas.</p>
+        </div>
+        <div class="swatches">
+          <div class="swatch swatch-60">
+            <span class="swatch-pct">60%</span>
+            <strong>Blanco Puro</strong>
+            <small>#FFFFFF · Fondos y respiro visual</small>
+          </div>
+          <div class="swatch swatch-30">
+            <span class="swatch-pct">30%</span>
+            <strong>Azul Marino</strong>
+            <small>#0A2540 · Títulos, estructura y textos</small>
+          </div>
+          <div class="swatch swatch-10">
+            <span class="swatch-pct">10%</span>
+            <strong>Rojo Acción</strong>
+            <small>#E63946 · Botones CTA y alertas clave</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION FINAL -->
+  <section id="demo" class="cta-section">
+    <div class="container cta-content">
+      <h2>Impulsa la retención de tus clientes hoy mismo</h2>
+      <p>Implementa Pulso Comercial en tu PyME o negocio independiente con una interfaz clara, confiable y hecha para el mundo real.</p>
+      <a href="#segmentos" class="btn btn-primary btn-lg">Comenzar con Pulso Comercial</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <strong>Pulso Comercial</strong> — Sistema de Adopción y Retención de Clientes.
+      </div>
+      <div>
+        Diseñado bajo principios HCI · Regla Visual 60-30-10
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script para interactividad de pestañas, confirmación de guardado y modo calle -->
+  <script>
+    // Cambio de pestañas entre los 3 segmentos
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.segment-panel');
+
+    tabButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabButtons.forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        panels.forEach(p => {
+          p.classList.remove('active');
+          p.hidden = true;
+        });
+
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        const targetPanel = document.getElementById(btn.dataset.target);
+        targetPanel.classList.add('active');
+        targetPanel.hidden = false;
+      });
+    });
+
+    // Demostración de visibilidad de estado en botón Guardar (Segmento Vendedor Informal)
+    const demoSaveBtn = document.getElementById('demoSaveBtn');
+    const saveFeedback = document.getElementById('saveFeedback');
+
+    demoSaveBtn.addEventListener('click', () => {
+      const now = new Date();
+      const time = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+      saveFeedback.textContent = `✓ Registro guardado con éxito a las ${time}. Historial actualizado.`;
+      saveFeedback.classList.add('visible');
+    });
+
+    // Modo Calle / Alto Contraste (Segmento Cliente)
+    const contrastToggleBtn = document.getElementById('contrastToggleBtn');
+    const panelCliente = document.getElementById('panel-cliente');
+
+    contrastToggleBtn.addEventListener('click', () => {
+      const isHighContrast = panelCliente.classList.toggle('high-contrast-mode');
+      contrastToggleBtn.textContent = isHighContrast
+        ? '🌙 Volver a Vista Estándar'
+        : '☀️ Modo Calle / Alto Contraste';
+    });
+  </script>
+
+</body>
+</html>
